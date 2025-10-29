@@ -1,0 +1,27 @@
+body {
+    background: linear-gradient(to left, #000 50%, #2a0a0a );
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+
+h1 {
+    font-family: 'Crypt Horror',sans-serif;
+    font-size: 100px;
+    color: #00ff00;
+}
+
+a {
+    text-decoration: none;
+    color: #00ff00;
+    background: #111;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 30px;
+    font-family: 'Crypt Horror', sans-serif;
+}

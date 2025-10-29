@@ -1,0 +1,33 @@
+body {
+    background: linear-gradient(to right, #000, #2a0a0a);
+    margin: 0;
+    padding: 0;
+}
+
+
+.gallery {
+   display: grid;
+   grid-template-columns: repeat(2,200px);
+   grid-template-rows: repeat(2,200px);
+   gap: 80px;
+   position: relative;
+   left: 400px;
+}
+
+.images img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+.images h2 {
+    color: #00ff00;
+    font-family: 'Crypt Horror', sans-serif;
+    font-size: 40px;
+}
+a {
+    text-decoration: none;
+    color:#00ff00 ;
+    font-family: 'Crypt Horror', sans-serif;
+    font-size: 30px;
+}
+
